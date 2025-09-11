@@ -2,6 +2,7 @@ from confluent_kafka.admin import AdminClient
 import sys
 import time
 
+#ensuring localhost is not used
 config = {
     'bootstrap.servers': 'kafka:9092'
 }
