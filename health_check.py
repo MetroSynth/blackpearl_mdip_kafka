@@ -7,6 +7,7 @@ config = {
     'bootstrap.servers': 'kafka:9092'
 }
 
+#primary health check
 def check_kafka():
     print(f"Starting health check at {time.ctime()}")
     for attempt in range(3):  # Retry up to 3 times
