@@ -2,7 +2,7 @@ from confluent_kafka import Consumer, KafkaError
 import json
 
 consumer_config = {
-    'bootstrap.servers': 'localhost:9092',
+    'bootstrap.servers': 'kafka:9092',
     'group.id': 'stock-group',
     'auto.offset.reset': 'earliest'
 }
